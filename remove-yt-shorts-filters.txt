@@ -16,7 +16,7 @@ youtube.com##[is-shorts]
 www.youtube.com##:matches-path(/^(?!\/feed\/history).*$/)ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts], a[href^="/shorts/"], ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2)
 www.youtube.com##:matches-path(/^(?!\/feed\/history).*$/)ytd-reel-shelf-renderer
 www.youtube.com##:matches-path(/^(?!\/feed\/history).*$/)grid-shelf-view-model:has(a[href^="/shorts/"], ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2, .shortsLockupViewModelHost)
-www.youtube.com##:matches-path(/^(?!\/feed\/history).*$/)ytd-item-section-renderer:has(ytd-reel-shelf-renderer, ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2, grid-shelf-view-model:has(a[href^="/shorts/"]))
+www.youtube.com##:matches-path(/^(?!\/feed\/history).*$/)ytd-item-section-renderer:has(ytd-reel-shelf-renderer, ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2, grid-shelf-view-model a[href^="/shorts/"])
 
 ! --- 3. Hide Individual Scattered Shorts (Desktop) ---
 ! Catches Shorts masquerading as regular videos in feeds, sidebar, and playlists
